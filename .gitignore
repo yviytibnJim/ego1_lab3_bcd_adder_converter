@@ -1,0 +1,29 @@
+# Vivado generated build, cache, simulation, hardware, and IP user directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.hbs/
+*.gen/
+.Xil/
+
+# Vivado synthesis/implementation checkpoints and logs
+*.dcp
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+vivado*.backup.jou
+vivado*.backup.log
+webtalk*
+usage_statistics_webtalk.*
+fsm_encoding.os
+clockInfo.txt
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

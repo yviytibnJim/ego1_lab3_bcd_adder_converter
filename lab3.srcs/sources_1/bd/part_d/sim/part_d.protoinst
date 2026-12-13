@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"part_d": {
+			"proto_instances": {
+			}
+		}
+	}
+}
